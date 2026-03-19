@@ -1,0 +1,13 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-03-19T18:14:43.613Z",
+    "data": {
+      "type": "GENESIS",
+      "message": "Voter Allocation System - Genesis Block"
+    },
+    "previousHash": "0",
+    "nonce": 39,
+    "hash": "003eb4dc77bb8b99efe8bff79c680fb12a6d3d251f0e004176c25da4bd3eca0b"
+  }
+]
